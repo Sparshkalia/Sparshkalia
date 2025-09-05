@@ -26,7 +26,7 @@
   "ML & Data": ["scikit-learn", "pandas", "numpy", "matplotlib", "seaborn"]
 }
 ```
-📌 Featured Projects
+## 📌 Featured Projects
 🔹 IPL Win Predictor
 
 ML-based Streamlit app predicting IPL match outcomes with 87% accuracy, featuring real-time inputs and 3D visualizations.
@@ -42,7 +42,7 @@ Stack: Rust, Next.js, WebSockets, Framer Motion
 A MERN-based video streaming platform with JWT authentication, playlists, likes, comments & Cloudinary integration for large uploads.
 Stack: MongoDB, Express.js, React.js, Node.js, Cloudinary
 
-🏆 Achievements
+## 🏆 Achievements
 
 🎖️ LeetCode Knight (1850+ rating, Top 5%)
 
@@ -56,6 +56,6 @@ Stack: MongoDB, Express.js, React.js, Node.js, Cloudinary
 
 📈 98.05 percentile in JEE Mains 2023 | Qualified JEE Advanced & KVPY
 
-📫 Connect with Me
+## 📫 Connect with Me
 >sparsh.kalia.ug23@nsut.ac.in
 >https://www.linkedin.com/in/sparshkalia/
