@@ -25,6 +25,7 @@
   "Databases": ["PostgreSQL", "MongoDB"],
   "ML & Data": ["scikit-learn", "pandas", "numpy", "matplotlib", "seaborn"]
 }
+```
 📌 Featured Projects
 🔹 IPL Win Predictor
 
