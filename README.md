@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Sparsh Kalia  
 
 🎓 B.Tech in Mathematics & Computing @ NSUT (Dept. Rank 2, Scholarship Holder)  
-💻 Backend Developer Intern @ LogiXjunction | Ex-Project Management Intern @ Pehchaan  
-🏆 Competitive Programmer – LeetCode Knight (1850+, Top 5%) | Codeforces 1100+  
+💻 Ex-Backend Developer Intern @ LogiXjunction | Ex-Project Management Intern @ Pehchaan  
+🏆 Competitive Programmer – LeetCode Knight (1850+, Top 5%) | Codeforces Pupil (1279) 
 🚀 Passionate about Backend, Full-Stack Web Development & Applied Machine Learning  
 
 ---
@@ -46,7 +46,7 @@ Stack: MongoDB, Express.js, React.js, Node.js, Cloudinary
 
 🎖️ LeetCode Knight (1850+ rating, Top 5%)
 
-🎖️ Codeforces 1100+, CodeChef 2★
+🎖️ Codeforces 1279+, CodeChef 2★
 
 🥉 3rd Prize – ICPC-style contest (100+ teams, NSUT DCode)
 
